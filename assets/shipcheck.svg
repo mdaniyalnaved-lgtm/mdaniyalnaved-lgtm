@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="title desc">
+<title id="title">Shipcheck</title><desc id="desc">Local repository release-readiness auditor with 39 checks, no runtime dependencies, and an interactive dashboard.</desc>
+<defs>
+  <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#14232d"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+  <linearGradient id="meter" x2="1" y2="0"><stop stop-color="#2b6b58"/><stop offset="1" stop-color="#69e3b1"/></linearGradient>
+</defs>
+<style>
+  .pulse{animation:pulse 3s ease-in-out infinite}
+  .scan{animation:scan 4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  @keyframes scan{0%,100%{transform:translateY(0);opacity:.22}50%{transform:translateY(44px);opacity:.85}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="899" height="175" rx="15" fill="#0b1118" stroke="#263842"/>
+<rect x="13" y="13" width="874" height="150" rx="11" fill="url(#panel)" stroke="#263842"/>
+<rect x="22" y="22" width="170" height="132" rx="8" fill="#0a151d" stroke="#263842"/>
+<rect x="35" y="33" width="144" height="110" rx="6" fill="#101f2a" stroke="#405868"/>
+<path d="M36 49H178" stroke="#405868" fill="none"/>
+<circle cx="43" cy="41" r="2" fill="#a0b5bb"/><circle cx="51" cy="41" r="2" fill="#a0b5bb"/><circle cx="59" cy="41" r="2" fill="#a0b5bb"/>
+<circle cx="77" cy="89" r="26" fill="none" stroke="#293e44" stroke-width="5"/>
+<circle cx="77" cy="89" r="26" fill="none" stroke="#69e3b1" stroke-width="5" stroke-dasharray="132 164" stroke-linecap="round" transform="rotate(-90 77 89)"/>
+<path d="M65 89l8 8 15-18" fill="none" stroke="#69e3b1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#263842"><rect x="115" y="70" width="49" height="5" rx="2.5"/><rect x="115" y="86" width="49" height="5" rx="2.5"/><rect x="115" y="102" width="49" height="5" rx="2.5"/></g>
+<g fill="url(#meter)"><rect x="115" y="70" width="41" height="5" rx="2.5"/><rect x="115" y="86" width="34" height="5" rx="2.5"/><rect x="115" y="102" width="45" height="5" rx="2.5"/></g>
+<path class="scan" d="M40 64H174" stroke="#69e3b1" stroke-width=".7" opacity=".4"/>
+<circle class="pulse" cx="168" cy="128" r="3" fill="#69e3b1"/>
+<text x="214" y="45" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="12" fill="#69e3b1" font-weight="700">MODULE / RELEASE READINESS</text>
+<text x="212" y="83" font-family="'DejaVu Sans',Arial,sans-serif" font-size="32" fill="#e8f4f2" font-weight="700">Shipcheck</text>
+<text x="214" y="109" font-family="'DejaVu Sans',Arial,sans-serif" font-size="15" fill="#a0b5bb" font-weight="400">39 automated checks for dependencies, documentation and release hygiene.</text>
+<text x="214" y="140" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="12" fill="#69e3b1" font-weight="500">Python  /  Static analysis  /  Zero runtime dependencies</text>
+<path d="M845 34h14v14m0-14-15 15" stroke="#69e3b1" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
