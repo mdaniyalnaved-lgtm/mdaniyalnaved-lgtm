@@ -16,6 +16,8 @@ Currently exploring software engineering, local AI and automation. Always open t
 
 <a href="https://github.com/mdaniyalnaved-lgtm/SiteDoctor"><img src="assets/sitedoctor.svg" width="100%" alt="SiteDoctor — Local website auditing with performance, SEO and accessibility reports. Open repository."></a>
 
+<a href="https://github.com/mdaniyalnaved-lgtm/Shipcheck"><img src="assets/shipcheck.svg" width="100%" alt="Shipcheck — Local repository release-readiness auditor with 39 checks, an interactive dashboard and no runtime dependencies. Open repository."></a>
+
 <img src="assets/shurai.svg" width="100%" alt="SHURAI — Experimental desktop assistant for file discovery, system information and automation. Work in progress.">
 
 SHURAI is a work in progress; no public repository is linked yet.
