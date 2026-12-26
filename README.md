@@ -18,9 +18,9 @@ Currently exploring software engineering, local AI and automation. Always open t
 
 <a href="https://github.com/mdaniyalnaved-lgtm/Shipcheck"><img src="assets/shipcheck.svg" width="100%" alt="Shipcheck — Local repository release-readiness auditor with 39 checks, an interactive dashboard and no runtime dependencies. Open repository."></a>
 
-<img src="assets/shurai.svg" width="100%" alt="SHURAI — Experimental desktop assistant for file discovery, system information and automation. Work in progress.">
+<a href="https://github.com/mdaniyalnaved-lgtm/SHURAI"><img src="assets/shurai.svg" width="100%" alt="SHURAI — Local-first Windows desktop AI assistant powered by Ollama, with approval-gated tools, file search and automation. Open repository."></a>
 
-SHURAI is a work in progress; no public repository is linked yet.
+[Download SHURAI v0.2.1](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases/tag/v0.2.1) · [All releases](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases)
 
 ### `> cat ./skills`
 
