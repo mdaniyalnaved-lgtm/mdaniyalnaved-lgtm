@@ -20,7 +20,7 @@ Currently exploring software engineering, local AI and automation. Always open t
 
 <a href="https://github.com/mdaniyalnaved-lgtm/SHURAI"><img src="assets/shurai.svg" width="100%" alt="SHURAI — Local-first Windows desktop AI assistant powered by Ollama, with approval-gated tools, file search and automation. Open repository."></a>
 
-[Download SHURAI v0.2.3 (Windows x64)](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases/download/v0.2.3/SHURAI-v0.2.3-Windows-x64.exe) · [Release notes](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases/tag/v0.2.3) · [All releases](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases)
+[Download SHURAI v0.2.4 (Windows x64)](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases/download/v0.2.4/SHURAI-v0.2.4-Windows-x64.exe) · [Release notes](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases/tag/v0.2.4) · [All releases](https://github.com/mdaniyalnaved-lgtm/SHURAI/releases)
 
 ### `> cat ./skills`
 
